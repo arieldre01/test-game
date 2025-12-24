@@ -281,3 +281,4 @@ drawClouds();
 drawGround();
 drawBird();
 
+
